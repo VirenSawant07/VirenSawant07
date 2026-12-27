@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Open%20to-DevOps%20%7C%20SRE%20%7C%20Cloud%20internships-2ea44f" alt="Open to internships">
 </p>
 
-Final-year B.Tech Computer Science student at JSPM's RSCOE, Pune (2023–2027). I like the part of software that happens after `git push`: CI/CD, containers, Kubernetes, GitOps and monitoring. Every number below was measured on a project I built.
+Final-year B.Tech Computer Science student at JSPM's RSCOE, Pune (2023–2027). I like the part of software that happens after `git push`: CI/CD, containers, Kubernetes, GitOps and monitoring. Every number below was measured, on my own projects or on team projects I worked on.
 
 **Available now** for a DevOps / SRE / Cloud internship (on-site or remote, Pune or Bangalore).
 
@@ -34,9 +34,9 @@ Pull-based continuous delivery for two FastAPI microservices on a 3-node Kind cl
 | Project | What it is | Highlights |
 |---|---|---|
 | [**Secure CI/CD Pipeline**](https://github.com/VirenSawant07/secure-cicd-pipeline) | DevSecOps pipeline for a Node.js API | 6-stage GitHub Actions pipeline · Trivy dependency, secret, IaC and container scans · CodeQL SAST · CycloneDX SBOM · Terraform for AWS ECS Fargate |
-| [**Flask DevSecOps App**](https://github.com/VirenSawant07/flask-app-pipeline) | Same pipeline pattern for a Python Flask app | flake8 + pytest · Bandit + CodeQL · Trivy · Terraform (ECS Fargate, ECR, ALB, IAM, S3 remote state) |
-| [**PetSecure**](https://github.com/VirenSawant07/petsecure) | Web app that reads a dog's emotion from a photo or a bark | EfficientNetB0 83.1% / CRNN 71.4% (5-fold CV) · Docker with health check · CI: ruff, 19 pytest tests, pip-audit · research paper presented at ISBM 2026 (Springer LNNS) |
-| [**BillWise**](https://github.com/VirenSawant07/BillWise-Hackathon) | Hackathon (WeMakeDevs × AWS): checks medical bills against government price ceilings | Serverless AWS: Amplify, API Gateway, Lambda, Textract, Bedrock · I built the React + TypeScript frontend |
+| [**Flask DevSecOps App**](https://github.com/VirenSawant07/flask-app-pipeline) | Same pipeline pattern for a Python Flask app | flake8 + pytest · CodeQL · Trivy · Terraform (ECS Fargate, ECR, ALB, IAM) |
+| [**PetSecure**](https://github.com/VirenSawant07/petsecure) | Final-year project, team of 4: web app that reads a dog's emotion from a photo or a bark | EfficientNetB0 83.1% / CRNN 71.4% (repeated 5-fold CV) · Docker with health check · CI: ruff, 19 pytest tests, pip-audit · two papers, listed below |
+| [**BillWise**](https://github.com/VirenSawant07/BillWise-Hackathon) | Hackathon (WeMakeDevs × AWS), team of 4: checks medical bills against government price ceilings | I built the React + TypeScript frontend with AI-assisted development · teammates built the serverless AWS backend (API Gateway, Lambda, Textract, Bedrock) |
 
 ---
 
@@ -44,9 +44,9 @@ Pull-based continuous delivery for two FastAPI microservices on a 3-node Kind cl
 
 - **Containers & orchestration:** Docker · Kubernetes · Helm · Kind
 - **CI/CD & GitOps:** GitHub Actions · ArgoCD · GHCR
-- **Cloud & IaC:** AWS (ECS Fargate, ECR, ALB, IAM, S3, Lambda, API Gateway, CloudWatch) · Terraform
+- **Cloud & IaC:** AWS (ECS Fargate, ECR, ALB, IAM, Lambda, API Gateway, CloudWatch) · Terraform
 - **Observability:** Prometheus · Grafana · Alertmanager
-- **Security:** Trivy · CodeQL · Bandit · Sealed Secrets · CycloneDX SBOM
+- **Security:** Trivy · CodeQL · Sealed Secrets · CycloneDX SBOM
 - **Languages:** Python · Bash · Java · JavaScript / TypeScript · SQL
 - **OS & tools:** Linux · Git
 
@@ -56,4 +56,9 @@ Pull-based continuous delivery for two FastAPI microservices on a 3-node Kind cl
 
 - Preparing for **AWS Certified Cloud Practitioner**
 - Next on the GitOps platform: canary releases with Argo Rollouts and admission policies with Kyverno
-- Certification: NPTEL Network Security (IIT Bombay, 2026)
+- Certifications: [GitHub Foundations (GH-900)](https://learn.microsoft.com/api/credentials/share/en-us/VirenSawant-3184/9C8056A259F4657?sharingId=BD68FF402D0F9D7C), Dec 2026 · NPTEL Network Security (IIT Bombay, 2026)
+
+### 📄 Research
+
+- *Pet Emotion Recognition from Images and Vocalizations: Implementation, Cross-Validation and Deployment* (first author). Presented at MCT4SD 2026, Manila; to appear in the proceedings.
+- *A Comprehensive Survey of Multimodal Emotion Recognition for Dogs: Vision, Audio, Wearables* (co-author). Presented at ISBM 2026, Bangkok; accepted in Springer LNNS (in press).
